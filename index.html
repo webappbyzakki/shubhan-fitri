@@ -346,7 +346,7 @@ const C = {
   hero: ["https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/fs0.webp", "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/fs1.webp", "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/fs2.webp" ], // GANTI: 3 foto pasangan
   ayat: { teks: "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.", sumber: "QS Ar-Rum: 21" },
   pria: {
-    nama: "Muhammad Shubhan Alkholili, S. Pd.",
+    nama: "M Shubhan Alkholili, S. Pd.",
     anak: "",
     ortu: "Bapak Ahmad Nawawi Kholil & Ibu Mukhsinatul Arifah, M. Pd.",
     foto: "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/fs1.webp"              // GANTI: foto pengantin pria
@@ -416,7 +416,7 @@ $("#app").innerHTML = `
   <label><span>Ucapan dan doa</span><textarea name="pesan" required maxlength="400"></textarea></label>
   <div class="row"><button class="btn pk" type="submit" id="kirim">Kirim ucapan</button><button class="btn sn" type="button" id="wa">Kirim lewat WhatsApp</button></div></form>
   <div id="list"><p class="empty">Memuat ucapan...</p></div></div></section>`;
-$("#foot").textContent = `Undangan digital oleh <a href="https://www.instagram.com/zakkimusyarrof" target="_blank" rel="noopener noreferrer" class="font-medium text-gold transition-colors hover:text-[#FFF9F0]">@zakkimusyarrof</a>`;
+$("#foot").innerHTML = `Undangan digital oleh <a href="https://www.instagram.com/zakkimusyarrof" target="_blank" rel="noopener noreferrer" class="font-medium text-gold transition-colors hover:text-[#FFF9F0]">@zakkimusyarrof</a>`;
 
 /* Buka undangan: sobek stub, lalu cover naik */
 const aud = $("#aud"), mus = $("#mus");
