@@ -403,7 +403,7 @@ $("#app").innerHTML = `
   <div class="cd" id="cd"><div><b id="d">0</b><small>hari</small></div><div><b id="h">0</b><small>jam</small></div><div><b id="m">0</b><small>menit</small></div><div><b id="s">0</b><small>detik</small></div></div></div>
   <div class="pol" data-cap="${A} &amp; ${B}">${xf(C.hero)}</div></div></section>
 <section class="ayat"><div class="wrap rv"><blockquote>${C.ayat.teks}</blockquote><cite>${C.ayat.sumber}</cite></div></section>
-<section><div class="wrap"><h2 class="rv">Dua mempelai, satu tujuan</h2><div class="duo">${paspor(C.pria, "ANAK DARI")}${paspor(C.wanita, "ANAK DARI")}</div></div></section>
+<section><div class="wrap"><h2 class="rv">Dua mempelai, satu tujuan</h2><div class="duo">${paspor(C.pria, "PUTRA DARI")}${paspor(C.wanita, "PUTRA DARI")}</div></div></section>
 <section style="padding-top:0"><div class="wrap"><h2 class="rv">Tiket acara</h2>${C.acara.map((e, i) => `
   <div class="tk rv"><div class="tg"><b>${e.hari}</b><span>${esc(e.bulan)}</span></div><div><h3>${esc(e.judul)}</h3><p><b>${esc(e.jam)}</b></p><p>${esc(e.tempat)}</p>
   <div class="row"><a class="btn pk" href="${e.peta}" target="_blank" rel="noopener">Buka peta</a><button class="btn sn" data-ics="${i}">Simpan ke kalender</button></div></div></div>`).join("")}</div></section>
