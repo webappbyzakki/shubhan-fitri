@@ -146,24 +146,24 @@ const firebaseConfig = {
 const P = (s, w, h) => `https://picsum.photos/seed/${s}/${w}/${h}`; // placeholder: GANTI dengan foto asli dari klien
 const C = {
   id: "shubhan-fitri",                     // dipakai sebagai nama koleksi ucapan di Firestore
-  musik: "",                               // GANTI: URL file .mp3 backsound (kosong = tombol musik disembunyikan)
-  wa: "6281200000000",                     // GANTI: nomor WhatsApp penerima RSVP (format 62...)
+  musik: "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/Married Life.mp3",                               // GANTI: URL file .mp3 backsound (kosong = tombol musik disembunyikan)
+  wa: "+6282133157537",                     // GANTI: nomor WhatsApp penerima RSVP (format 62...)
   studio: "@zakkimusyarrof",
   tujuan: "Pelaminan",
   panggilan: ["Shubhan", "Fitri"],
-  hero: [P("hero1", 1000, 1250), P("hero2", 1000, 1250), P("hero3", 1000, 1250)], // GANTI: 3 foto pasangan
+  hero: ["https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/sf1.webp", "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/sf2.webp", "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/sf3.webp" ], // GANTI: 3 foto pasangan
   ayat: { teks: "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.", sumber: "QS Ar-Rum: 21" },
   pria: {
     nama: "Muhammad Shubhan Alkholili, S. Pd.",
     anak: "Putra dari",
     ortu: "Bapak Ahmad Nawawi Kholil & Ibu Mukhsinatul Arifah, M. Pd.",
-    foto: P("pria", 800, 800)              // GANTI: foto pengantin pria
+    foto: "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/sf2.webp"              // GANTI: foto pengantin pria
   },
   wanita: {
     nama: "Fitri Nur Anisa', S. Pd.",
     anak: "Putri dari",
     ortu: "Bapak Muslimin dan Ibu Yasri",
-    foto: P("wanita", 800, 800)            // GANTI: foto pengantin wanita
+    foto: "https://cdn.jsdelivr.net/gh/webappbyzakki/shubhan-fitri@main/sf3.webp"            // GANTI: foto pengantin wanita
   },
   acara: [
     {
